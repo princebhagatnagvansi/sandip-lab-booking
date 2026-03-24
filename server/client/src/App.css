@@ -1,0 +1,68 @@
+/* Global Reset & Base Styles */
+body {
+  background-color: #f0f2f5;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  margin: 0;
+  color: #1a1a1b;
+}
+
+/* 📱 Mobile-First Login/Register Container */
+.login-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px; /* Prevents box from touching screen edges on mobile */
+}
+
+/* 📦 Responsive Login Box */
+.login-box {
+  width: 100%;
+  max-width: 400px; /* Limits width on desktop */
+  padding: 2rem;
+  border-radius: 16px;
+  background: white;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+  text-align: center;
+}
+
+/* 🃏 Modern Responsive Cards */
+.card {
+  border: none;
+  border-radius: 12px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  height: 100%; /* Ensures all cards in a row are equal height */
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* 🔘 Modern Buttons */
+.btn {
+  border-radius: 8px;
+  padding: 10px 20px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+/* 📏 Responsive Typography */
+h2 {
+  font-weight: 700;
+  font-size: calc(1.5rem + 1vw); /* Fluid typography */
+}
+
+/* 📱 Media Queries for fine-tuning */
+@media (max-width: 576px) {
+  .login-box {
+    padding: 1.5rem;
+    border-radius: 0; /* Optional: Full-screen feel on very small phones */
+    box-shadow: none;
+    background: transparent;
+  }
+  
+  .navbar-brand {
+    font-size: 1.1rem;
+  }
+}
