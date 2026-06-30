@@ -1,4 +1,4 @@
-const User = require("../models/User");
+const user = require("../models/user");
 
 const authorizeRoles = (...roles) => {
 
